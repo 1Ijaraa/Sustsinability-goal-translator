@@ -19,6 +19,7 @@ function isValid(data) {
         ['id', 'goalId', 'role', 'ritual', 'cadence', 'text', 'contribution', 'indicator', 'proposedBy', 'comment'].every((k) => isText(a[k])) &&
         a.status in STATUS &&
         Array.isArray(a.history) &&
+        a.history.every((h) => h && ['step', 'role', 'date', 'comment'].every((k) => isText(h[k]))) &&
         Number.isInteger(a.doneCount),
     )
   )
