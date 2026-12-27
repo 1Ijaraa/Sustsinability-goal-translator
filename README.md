@@ -1,2 +1,2 @@
-# Sustsinability-goal-translator
-A tool to translate corporate sustainability goal into operational specific actions
+# Sustainability-goal-translator
+A tool to translate corporate sustainability goals into operationally specific actions
