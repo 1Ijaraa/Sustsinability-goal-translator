@@ -4,14 +4,14 @@
 > anything. Update it at every save point. Replace content — do not append.
 > History lives in git.
 
-**Session:** 0 — build not started
-**Last updated:** 27 December 2026 — by Project Governor, pre-build
+**Session:** 1
+**Last updated:** 27 December 2026 — build session
 **Live URL:** none yet [Rule: fill in after the first successful deploy]
 **First deploy:** not yet [Rule: the date the first pull request was merged with all builder checks passing]
 **Stage:** business logic [Rule: advance when this stage's items are absorbed into Current state]
 
 ## Plan for this session
-None yet. [Rule: state the lane (fix / change), propose, and write the approved plan here (3–8 lines, with the checks that prove it). Replaced each session.]
+Change (first build of spec v1.0): setup; fixtures, status rules and storage; the screens (8.1–8.4, footer); checks D1–D16 and S1–S9 and the verifier; pull request. [Rule: state the lane (fix / change), propose, and write the approved plan here (3–8 lines, with the checks that prove it). Replaced each session.]
 
 ## Current state
 Nothing built. Repo root holds CLAUDE.md, PROGRESS.md, product-spec.md, three intent notes, menlo-goal-to-action-matrix.md, checks.md, .claude/settings.json and README.md.
