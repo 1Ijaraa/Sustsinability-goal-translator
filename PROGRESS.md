@@ -5,9 +5,9 @@
 > History lives in git.
 
 **Session:** 1
-**Last updated:** 27 December 2026 — build session
+**Last updated:** 28 December 2026 — build session
 **Live URL:** none yet [Rule: fill in after the first successful deploy]
-**First deploy:** not yet [Rule: the date the first pull request was merged with all builder checks passing]
+**First deploy:** 28 December 2026 [Rule: the date the first pull request was merged with all builder checks passing]
 **Stage:** business logic [Rule: advance when this stage's items are absorbed into Current state]
 
 ## Plan for this session
@@ -22,16 +22,12 @@ Session 1 (27 December 2026): built the whole page and ran the checks in a headl
 [Rule: 3–5 lines, replaced each session.]
 
 ## Remaining work
-- [ ] Checks pass for this stage — builder rows S1–S6 still to record
-- [ ] Builder: connect the repo to a Netlify site before the pull request (branch to deploy: main)
-- [ ] Push the branch, confirm it, open the pull request
-- [ ] Builder checks on the Deploy Preview (numbered list on request); fix failures in this session
 - [ ] Builder: merge the pull request and delete the branch → main deploys; send the site address
 [Rule: completed items are absorbed into Current state. This list only shrinks.]
 
 ## Check results
 27 December 2026, verifier (commit b1f4c28): D1–D16 PASS; S1, S4, S5, S7, S8, S9 PASS; S2, S3, S6 are the builder's; no refusal checks. Two findings, both fixed and rechecked by Claude Code: damaged saved history blanked the page; the company-name lookalike appeared in vite.config.js.
-Builder checks (S1–S6 on the Deploy Preview): pending.
+Builder checks, 28 December 2026: S1–S6 PASS on the Deploy Preview of pull request 1.
 [Rule: the verifier's report per phase, dated. Kept, never cleared.]
 
 ## Build decisions

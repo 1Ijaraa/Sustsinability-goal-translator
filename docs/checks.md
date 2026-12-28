@@ -31,11 +31,11 @@ Run from a reset demo against the fixtures in `src/fixtures/`.
 | # | Screen | What must be true | Performed by | Last result |
 |---|---|---|---|---|
 | S1 | Intro | Heading, three large figures with "Proposed" labels, readable on a phone | builder, verifier | PASS 2026-12-27 (Claude Code) |
-| S2 | Why | Five blocks and six themes; reads as commitment, not compliance | builder | |
-| S3 | Translator | One goal at a time; a newcomer can say how an action reaches the goal | builder | |
+| S2 | Why | Five blocks and six themes; reads as commitment, not compliance | builder | PASS 2026-12-28 (builder, Deploy Preview) |
+| S3 | Translator | One goal at a time; a newcomer can say how an action reaches the goal | builder | PASS 2026-12-28 (builder, Deploy Preview) |
 | S4 | Submission and approval | All three roles show the right form, queue and buttons; path diagram shows both return routes | builder, verifier | PASS 2026-12-27 (Claude Code) |
 | S5 | Footer | Exact avoided-emissions line, demo line, Reset demo | builder, verifier | PASS 2026-12-27 (Claude Code) |
-| S6 | Whole page | A colleague who has not seen it explains the goals, why, and one thing to do, unaided | builder | |
+| S6 | Whole page | A colleague who has not seen it explains the goals, why, and one thing to do, unaided | builder | PASS 2026-12-28 (builder, Deploy Preview) |
 | S7 | Whole page | No percentage sign in headline figures, seeded goals or actions; no reporting-standard codes | verifier | PASS 2026-12-27 (Claude Code) |
 | S8 | Built files (`dist/`) and `src/` | Searching, ignoring case, for the real company name, "High-Tech Anthropolog" and any personal name from the reference files finds nothing | Claude Code, verifier | PASS 2026-12-27 (Claude Code) |
 | S9 | netlify.toml | matches the stack: npm run build, publish dist | Claude Code | PASS 2026-12-27 (Claude Code) |
