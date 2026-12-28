@@ -1,0 +1,58 @@
+[
+  {
+    "id": "g1",
+    "theme": "Climate",
+    "title": "Lower the carbon intensity of client software",
+    "whyItMatters": "Every request our software serves uses computing power and energy.",
+    "measure": "Software carbon intensity (gCO2e per 1,000 requests)",
+    "state": "active"
+  },
+  {
+    "id": "g2",
+    "theme": "Climate",
+    "title": "Use less studio electricity",
+    "whyItMatters": "Idle screens and test equipment use power all night.",
+    "measure": "Electricity use (kWh per square foot per year)",
+    "state": "active"
+  },
+  {
+    "id": "g3",
+    "theme": "Climate",
+    "title": "Cut the carbon of workshop travel",
+    "whyItMatters": "Visitors travelling to us is part of our footprint.",
+    "measure": "Emissions per attendee (kgCO2e)",
+    "state": "active"
+  },
+  {
+    "id": "g4",
+    "theme": "Circular economy",
+    "title": "Waste less paper card stock",
+    "whyItMatters": "We plan on paper cards, so reuse matters.",
+    "measure": "Card stock used (kg per quarter)",
+    "state": "active"
+  },
+  {
+    "id": "g5",
+    "theme": "Circular economy",
+    "title": "Make hardware last longer",
+    "whyItMatters": "Repairing avoids making and discarding new equipment.",
+    "measure": "Average active life of equipment (years)",
+    "state": "active"
+  },
+  {
+    "id": "g6",
+    "theme": "Governance",
+    "title": "Make compute impact visible when work is planned",
+    "whyItMatters": "We can only choose well if we see the trade-off before building.",
+    "measure": "Share of new story cards with a compute tag",
+    "state": "active"
+  },
+  {
+    "id": "g7",
+    "theme": "People",
+    "title": "Keep a sustainable pace",
+    "whyItMatters": "Care for people is part of sustainability.",
+    "measure": "Team-weeks with work above 40 hours",
+    "state": "active"
+  }
+]
